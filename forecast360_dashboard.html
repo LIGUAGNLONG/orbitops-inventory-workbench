@@ -19,19 +19,19 @@
       <div><h1>Forecast 预测 · Forecast360</h1><p>已完整克隆“数据转换”和“历史预测复盘查看”两套网页功能。</p></div>
       <div class="tabs"><button class="tab active" data-src="forecast360_viewer.html">预测复盘查看</button><button class="tab" data-src="forecast360_converter.html">数据转换</button></div>
     </div>
-    <div class="hint" id="hint">首次使用：在“预测复盘查看”中点击“打开 DATA 文件夹”，选择 <b>Y:\逸塑计划部\20，预测对比\历史预测对比</b>。原网页功能、筛选、图表、明细导出与目录诊断均保留。</div>
+    <div class="hint" id="hint">Forecast360 已自动读取并展示网页同步数据；无需再手动选择 DATA 文件夹。本地文件夹选择功能仅用于离线核对或临时数据复核。</div>
   </header>
-  <iframe class="frame" id="frame" src="forecast360_viewer.html?v=20261217_forecast360_module"></iframe>
+  <iframe class="frame" id="frame" src="forecast360_viewer.html?v=20261217_forecast360_autoload2"></iframe>
 </div>
 <script>
 const frame=document.getElementById('frame'),hint=document.getElementById('hint');
 const hints={
- 'forecast360_viewer.html':'首次使用：在“预测复盘查看”中点击“打开 DATA 文件夹”，选择 Y:\\逸塑计划部\\20，预测对比\\历史预测对比。原网页功能、筛选、图表、明细导出与目录诊断均保留。',
+ 'forecast360_viewer.html':'Forecast360 已自动读取网页同步数据；可用筛选、图表、明细导出和目录诊断。仅在离线或临时核对时才需要选择本地 DATA 文件夹。',
  'forecast360_converter.html':'在“数据转换”中选择历史/预测 Excel，转换结果写入你指定的 DATA 文件夹；本模块保持原网页的本地目录读写授权流程。'
 };
 document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');
- const src=btn.dataset.src;frame.src=src+'?v=20261217_forecast360_module';hint.textContent=hints[src];
+ const src=btn.dataset.src;frame.src=src+'?v=20261217_forecast360_autoload2';hint.textContent=hints[src];
 }));
 </script>
 </body>
