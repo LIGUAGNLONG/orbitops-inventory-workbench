@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forecast 预测｜Forecast360</title>
+<style>
+:root{--bg:#eef3f8;--panel:#fff;--line:#d9e2ec;--text:#172033;--muted:#64748b;--blue:#2563eb;--cyan:#0891b2}
+*{box-sizing:border-box}html,body{height:100%;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;color:var(--text);background:var(--bg)}
+.app{height:100%;display:grid;grid-template-rows:auto 1fr}.top{padding:14px 18px 12px;background:linear-gradient(135deg,#fff,#f4f8ff);border-bottom:1px solid var(--line)}
+.heading{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.heading h1{font-size:18px;margin:0}.heading p{margin:5px 0 0;font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:8px;align-items:center}.tab{border:1px solid var(--line);border-radius:9px;background:#fff;color:#334155;padding:8px 12px;cursor:pointer;font-weight:700;font-size:13px}.tab.active{background:var(--blue);border-color:var(--blue);color:#fff}.hint{margin-top:10px;padding:9px 11px;border-radius:8px;background:#ecfeff;border:1px solid #bae6fd;color:#155e75;font-size:12px;line-height:1.55}.frame{border:0;width:100%;height:100%;background:#fff}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="heading">
+      <div><h1>Forecast 预测 · Forecast360</h1><p>已完整克隆“数据转换”和“历史预测复盘查看”两套网页功能。</p></div>
+      <div class="tabs"><button class="tab active" data-src="forecast360_viewer.html">预测复盘查看</button><button class="tab" data-src="forecast360_converter.html">数据转换</button></div>
+    </div>
+    <div class="hint" id="hint">首次使用：在“预测复盘查看”中点击“打开 DATA 文件夹”，选择 <b>Y:\逸塑计划部\20，预测对比\历史预测对比</b>。原网页功能、筛选、图表、明细导出与目录诊断均保留。</div>
+  </header>
+  <iframe class="frame" id="frame" src="forecast360_viewer.html?v=20261217_forecast360_module"></iframe>
+</div>
+<script>
+const frame=document.getElementById('frame'),hint=document.getElementById('hint');
+const hints={
+ 'forecast360_viewer.html':'首次使用：在“预测复盘查看”中点击“打开 DATA 文件夹”，选择 Y:\\逸塑计划部\\20，预测对比\\历史预测对比。原网页功能、筛选、图表、明细导出与目录诊断均保留。',
+ 'forecast360_converter.html':'在“数据转换”中选择历史/预测 Excel，转换结果写入你指定的 DATA 文件夹；本模块保持原网页的本地目录读写授权流程。'
+};
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));btn.classList.add('active');
+ const src=btn.dataset.src;frame.src=src+'?v=20261217_forecast360_module';hint.textContent=hints[src];
+}));
+</script>
+</body>
+</html>
