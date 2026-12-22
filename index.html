@@ -38,7 +38,7 @@
 </div>
 <script>
 const navs=[...document.querySelectorAll('.nav')], frame=document.getElementById('mainFrame'), openNew=document.getElementById('openNew');
-const BUILD_VERSION='age20261222093830';
+const BUILD_VERSION='dom20261222094755';
 function versioned(src){ return src + (src.includes('?') ? '&' : '?') + 'v=' + encodeURIComponent(BUILD_VERSION); }
 
 frame.addEventListener('load',()=>{[500,1500,3500,7000].forEach(t=>setTimeout(()=>{try{frame.contentWindow&&frame.contentWindow.apply&&frame.contentWindow.apply()}catch(e){console.warn('module delayed render skipped',e)}},t));});
