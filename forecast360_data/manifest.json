@@ -1,7 +1,7 @@
 {
   "schema":"F360.webmanifest.1",
-  "generatedAt":"2026-12-17T11:02:05",
-  "revision":"551be3449edebc07",
+  "generatedAt":"2026-12-22T10:42:31",
+  "revision":"80c7cc382be32689",
   "source":"Y:\\逸塑计划部\\20，预测对比\\历史预测对比",
   "files":[
     {
@@ -689,6 +689,30 @@
       "sha256":"7a589ab6943dbbc4e3552ae1fe19e5a77209a56cc89a3b252d19add144e61874"
     },
     {
+      "name":"forecast_2026-12-21_20261222021456861_2a96j_000_1.index.json",
+      "size":412000,
+      "lastModified":1797905702000,
+      "sha256":"c4cff61d0e4e2ac9e370c739189990adf1663f3be613b7d96fac7f2af041ec36"
+    },
+    {
+      "name":"forecast_2026-12-21_20261222021456861_2a96j_000_1.view.json",
+      "size":994551,
+      "lastModified":1797905700000,
+      "sha256":"cbf2a59d546c298e6926d633b39958d097ebba3508596c937e018469ed032bfe"
+    },
+    {
+      "name":"forecast_2026-12-21_20261222104149177_45f4c798_1.index.json",
+      "size":411996,
+      "lastModified":1797907311000,
+      "sha256":"93e0bbba03ed1ca9ea6f8fdfcaf9588389d7096fae66d1319925991842822af9"
+    },
+    {
+      "name":"forecast_2026-12-21_20261222104149177_45f4c798_1.view.json",
+      "size":994551,
+      "lastModified":1797907310000,
+      "sha256":"cbf2a59d546c298e6926d633b39958d097ebba3508596c937e018469ed032bfe"
+    },
+    {
       "name":"history_2025-01_20261216103902517_saucp_000_1.index.json",
       "size":224583,
       "lastModified":1797472199000,
@@ -975,11 +999,107 @@
       "size":1871925,
       "lastModified":1797472368000,
       "sha256":"d10ea0c9406c4bae66ba8ff7b6afd34208b131e7a0c19e5616558108c31faef5"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_013_1.index.json",
+      "size":522249,
+      "lastModified":1797904514000,
+      "sha256":"76fe133bcda0e0e49280a3ac9a2002accf22f0f6a4da9f1c9fed4c38d549065f"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_013_1.view.json",
+      "size":2165318,
+      "lastModified":1797904513000,
+      "sha256":"e43a651394766d231aef4e377523cf83f6a71f8b2ac63ffa774b006f8251ecb1"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_014_1.index.json",
+      "size":523636,
+      "lastModified":1797904558000,
+      "sha256":"4f4ceb875348a3182dacfa7c28b13f43e766287c339fd13ef77ad3776417a503"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_014_1.view.json",
+      "size":2306033,
+      "lastModified":1797904557000,
+      "sha256":"711b712c53319a7b419ee1c5ffd41a65593dab9bb3c24f88cecea34498f30445"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_015_1.index.json",
+      "size":530722,
+      "lastModified":1797904614000,
+      "sha256":"f428e9c503a58fb2f145236cc4365a4e313c55e25b94b0e19e74f86ca5fa60ce"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_015_1.view.json",
+      "size":2612245,
+      "lastModified":1797904613000,
+      "sha256":"4d3cbde66f8557157858b11d03131f8faffcb4daa4156991bbed58123cf25eae"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_016_1.index.json",
+      "size":535268,
+      "lastModified":1797904667000,
+      "sha256":"740fd792f1056129832fb998e0a530f35a42c53228259702030cc00f2b73ec00"
+    },
+    {
+      "name":"history_2026-12_20261222014833813_l7jsl_016_1.view.json",
+      "size":2909871,
+      "lastModified":1797904666000,
+      "sha256":"7b077039f617fc07127fa2f87a4167b07746b1515998a0681d2ad55ee7835204"
+    },
+    {
+      "name":"history_2026-12_20261222103123776_dce52af3_1.index.json",
+      "size":522244,
+      "lastModified":1797906702000,
+      "sha256":"f6a5a3a93c9a3b929b22e790c9d01a382d8f741b391869b4b3bca899e02250d7"
+    },
+    {
+      "name":"history_2026-12_20261222103123776_dce52af3_1.view.json",
+      "size":2165318,
+      "lastModified":1797906701000,
+      "sha256":"e43a651394766d231aef4e377523cf83f6a71f8b2ac63ffa774b006f8251ecb1"
+    },
+    {
+      "name":"history_2026-12_20261222103423241_b0b7d725_1.index.json",
+      "size":523631,
+      "lastModified":1797906886000,
+      "sha256":"85a98b745842f6d3305db2ae1991cc5ecc05a87f56d3a5aeaa282f03681dd61b"
+    },
+    {
+      "name":"history_2026-12_20261222103423241_b0b7d725_1.view.json",
+      "size":2519825,
+      "lastModified":1797906885000,
+      "sha256":"226656d31b842718105f665c254c38a8310fa003339797341a2f94e44fa37e68"
+    },
+    {
+      "name":"history_2026-12_20261222103737043_d7bc2ae2_1.index.json",
+      "size":530717,
+      "lastModified":1797907080000,
+      "sha256":"2180419f2e228608a2ef214c4af9b97fb561c2e83ecbc3ce4fbe989b24c42d7f"
+    },
+    {
+      "name":"history_2026-12_20261222103737043_d7bc2ae2_1.view.json",
+      "size":2854495,
+      "lastModified":1797907080000,
+      "sha256":"0cb7d933d8f1443ebc1f3741ef7d24b7eb186e197b75182caf791efc3e1928ba"
+    },
+    {
+      "name":"history_2026-12_20261222104120211_76c250d1_1.index.json",
+      "size":535263,
+      "lastModified":1797907307000,
+      "sha256":"4d1215fc2db72d240b55b5bdeae9d17f325cd2bc9952e1ad735029ac7ccbf865"
+    },
+    {
+      "name":"history_2026-12_20261222104120211_76c250d1_1.view.json",
+      "size":3179763,
+      "lastModified":1797907306000,
+      "sha256":"d4e9a00cb681c7848156414bd6d32f2c426ea975be0675c884d39892d9431143"
     }
   ],
   "summary":{
-    "files":162,
-    "indexes":81,
-    "views":81
+    "files":182,
+    "indexes":91,
+    "views":91
   }
 }
