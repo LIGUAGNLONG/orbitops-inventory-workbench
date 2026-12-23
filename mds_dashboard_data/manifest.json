@@ -1,22 +1,26 @@
 {
   "schema":"MDS.webmanifest.1",
-  "generatedAt":"2026-12-22T10:46:01",
-  "revision":"0d6eaae93a862816",
+  "generatedAt":"2026-12-23T18:35:44",
+  "revision":"b7869a8a858d3a40",
+  "viewerSource":{
+    "name":"MSKU_历史表现查询_V3.0.10.html",
+    "sha256":"8d6b32c186b7b508a0cc704d7b3efba62519d61f3c6c1dd7284f057dcd0f61c8"
+  },
   "source":"Y:\\逸塑计划部\\21, 预测MDS看板\\DATA",
   "chunkSize":2097152,
   "files":[
     {
-      "name":"DMS_DATA/v-2026-12-15T04-05-24-606Z-288455bd.blocks",
-      "size":664952,
-      "lastModified":1797480308000,
-      "sha256":"51202304e7b44bbb32f8b02cfc9cffe6e7f1653e289c4c902697ca8f43d4dacd",
+      "name":"DMS_DATA/v-2026-12-22T07-43-20-603Z-94eb204d.blocks",
+      "size":1168107,
+      "lastModified":1797925402000,
+      "sha256":"7537f20d18c78d05579ced98449b255637ec6ed7ed0c4290739a593e150e379a",
       "chunks":[
         {
-          "url":"chunks/b622dd2ff27bfa3afb76/0000.gz",
+          "url":"chunks/24a5d789722542640d75/0000.gz",
           "offset":0,
-          "rawSize":664952,
+          "rawSize":1168107,
           "gzip":true,
-          "sha256":"51202304e7b44bbb32f8b02cfc9cffe6e7f1653e289c4c902697ca8f43d4dacd"
+          "sha256":"7537f20d18c78d05579ced98449b255637ec6ed7ed0c4290739a593e150e379a"
         }
       ]
     },
@@ -87,12 +91,12 @@
     },
     {
       "name":"month-2026-12.msku-index.json",
-      "size":961469,
-      "lastModified":1797906891000,
-      "sha256":"da705f97ed83e7f5be9e667e6509332f27824e1f7f8851e8432275b87c80d377",
-      "url":"whole/cb403387f2cecf659ea6.gz",
+      "size":962997,
+      "lastModified":1797907961000,
+      "sha256":"2aa51c643b82f2147eb47afa656828acb5b9c0378fd6ef4bc4dacea42af2b33c",
+      "url":"whole/f30efb856d2d1a91b208.gz",
       "gzip":true,
-      "rawSize":961469
+      "rawSize":962997
     },
     {
       "name":"msku-0031d9f2-08cd-479b-aecc-2b57df94bb09.msku-data",
@@ -720,115 +724,115 @@
       "rawSize":953562
     },
     {
-      "name":"msku-187e17aa-3cd9-4f5d-b890-7e0f2f514b6f.msku-data",
-      "size":31419611,
-      "lastModified":1797906876000,
-      "sha256":"db2f1fdf9bea5b726d73fe2d3d8b6a3c6fd9d172c0934c1b20945c5d7b5ca12b",
+      "name":"msku-38f2ee3b-336b-46fa-a114-ab7e4f6b3bd1.msku-data",
+      "size":31421376,
+      "lastModified":1797907937000,
+      "sha256":"2256d78f62d9006f2e4f569aa8bc76b50e29a7ada2863dbfa87ca149dd53357e",
       "chunks":[
         {
-          "url":"chunks/e2d002bf895b60ef4fd3/0000.gz",
+          "url":"chunks/5d3ee37221bf3bdde8d1/0000.gz",
           "offset":0,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"7a696de2cb1abe918a3e8eddcaf751ad13d5c93e2e87e8e95304c516200ac02e"
+          "sha256":"48f66db8f9491fc01b4e1d62416ef53031c25c97388caa1cfc3e36c543a3a6e9"
         },
         {
-          "url":"chunks/fecb2e42160acca16b1e/0001.gz",
+          "url":"chunks/c0af94d613d47e5e8550/0001.gz",
           "offset":2097152,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"3f3d91dcf10cb955c36c03924181701263de38744679e6caf474428fc2566677"
+          "sha256":"6bd043c0b8860bef2b33ba40e86389f06aebbc1ec7fa1acd959f1e85b5e646ba"
         },
         {
-          "url":"chunks/baf465dbcfc9aa84a173/0002.gz",
+          "url":"chunks/2e6aa3a93130bcd7f545/0002.gz",
           "offset":4194304,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"8abcf29274ab3e17b0b9abd14328e2d92f941bdad0c0cc9d782aae52053c6e30"
+          "sha256":"d9704a4a743c2a12ce573c31560adb50f036174fa8a1dd56ba3462601962e54f"
         },
         {
-          "url":"chunks/26117157791054c9bcd0/0003.gz",
+          "url":"chunks/59080daeb59a190b4a71/0003.gz",
           "offset":6291456,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"c31cccb80daad33c8da77e9d3df3bb1640fbd0976107586efe8b207f55eacf3b"
+          "sha256":"01353dcd0dc80f960ce56d95e1765e3ccf9f1ce7f9cd2b2deb0758d569cda791"
         },
         {
-          "url":"chunks/68508965adb25a5ae295/0004.gz",
+          "url":"chunks/a1c61cadc941e11de3c9/0004.gz",
           "offset":8388608,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"4c8103d47452578ee6049020ad06bfb32e0b1f667c0b0e2826a1a6bb457bc6d2"
+          "sha256":"2a91e365cec04827ec3a7eca6fb6ac5e67018c7fc75a073e18473d9bf39a81c4"
         },
         {
-          "url":"chunks/d1c8e398fea7bd1a189f/0005.gz",
+          "url":"chunks/24281cb48399e7fa6b15/0005.gz",
           "offset":10485760,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"10c066c33e5fc4d1dcecfc7259c9245bc5ce60b71894c5a559e4cec9cffd158c"
+          "sha256":"e0b2dfead0dabc186b4a4dee1dc54aebbfd27a137248323ae4722fa52caa0a37"
         },
         {
-          "url":"chunks/05d912b234c8fdf6cee1/0006.gz",
+          "url":"chunks/864ee4f98b6b719fe20f/0006.gz",
           "offset":12582912,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"5130aedb67757da5af7a9349aa7ffbb36a43452d1a5355b4fdb249da3fbbf738"
+          "sha256":"3edbab053279b47b0abac255cdd1e430373fb0c441dd9dcc99b9f04ba2a96d4d"
         },
         {
-          "url":"chunks/76828b85df68baad95b9/0007.gz",
+          "url":"chunks/50a18a342cb20ae5371d/0007.gz",
           "offset":14680064,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"8c6b8343629a4639de590398142654792375250f4372c619109bd683ebe90ee5"
+          "sha256":"8d3658405c304ae3ee7b9c92337c391167a555176e2b314258c72f0cb8b36b4d"
         },
         {
-          "url":"chunks/6e856136a06a8596b6b8/0008.gz",
+          "url":"chunks/08adbec2b7b1149517f5/0008.gz",
           "offset":16777216,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"5ac15f097aabef0ce85bc3cdb505d74aef1dfcdf70e18976dfb225e3ea7c0f5d"
+          "sha256":"7cf99d2c8d744a664c18bce58deae1e0942769f88b7a1234456493a2526d49c8"
         },
         {
-          "url":"chunks/e21ea982605b89c1d9c3/0009.gz",
+          "url":"chunks/c514d5bb75f70b729ef7/0009.gz",
           "offset":18874368,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"ed9e505f278678bb9886e578bcb0e3bc0f70a713124ccf54db8b413700735b51"
+          "sha256":"f2a56d858ca823494419595158f0fd08192a04b484276571276fade21cf39326"
         },
         {
-          "url":"chunks/49f0967e0d2e2b922a8c/0010.gz",
+          "url":"chunks/4b7290ccee731c597304/0010.gz",
           "offset":20971520,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"7d70a8d9fc5df69bf0fb6c56bd3eb014f1eb124879defaad102d5ea4a2b751e2"
+          "sha256":"987313f476a83cc73d9c0c68e6374da553b87de710cdddac6468c88d58aa77fa"
         },
         {
-          "url":"chunks/f1c216bc3e5d18b4bef5/0011.gz",
+          "url":"chunks/c02e8514770635bb4271/0011.gz",
           "offset":23068672,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"6db577d950b21d3d7fcb4c70b93a93bb38c2cfb234f2e90ecb637383255b85d1"
+          "sha256":"7956887528d925c223100cc9335dfd91b09a636cd804f198d229bad108902858"
         },
         {
-          "url":"chunks/ce1b82f0d2a042efadf9/0012.gz",
+          "url":"chunks/534bee7f510d22639cc8/0012.gz",
           "offset":25165824,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"3e9977dc3189e2bd7b7c742329b596c6fc8c798e1b4d1cba567e9845f33d9dbe"
+          "sha256":"8bc6f1760cac3c94669474cd2e45d21c5793d686d7f8eca526197812415ca3a4"
         },
         {
-          "url":"chunks/7bcdffeed9e9805b1fb1/0013.gz",
+          "url":"chunks/55302d190b226da5a002/0013.gz",
           "offset":27262976,
           "rawSize":2097152,
           "gzip":true,
-          "sha256":"b52cc795cd1d817fdfc4ff2dd3867eefa3da3c6989a4ea2bff94ce8e9d0d07c7"
+          "sha256":"4168f3840b6a1771d5bf4ddca7b80be30921e898e8f334d89181cdbd0f70962d"
         },
         {
-          "url":"chunks/a73429a583996a72788e/0014.gz",
+          "url":"chunks/93cab3f4ea79ff441f12/0014.gz",
           "offset":29360128,
-          "rawSize":2059483,
+          "rawSize":2061248,
           "gzip":true,
-          "sha256":"40ea7c2bf8674401a3296ef08f7e1158d54fc0493371eb2f89bbbd84f6b1cf07"
+          "sha256":"5806fb64adfdd43037a8f6752e04de4f885c27b10698172149869a78573b0e24"
         }
       ]
     },
@@ -3313,12 +3317,12 @@
     },
     {
       "name":"plan-dms.current.json",
-      "size":275954,
-      "lastModified":1797479928000,
-      "sha256":"e400c6c55cb83970da9d31d17ce7fa1cf7a822119c96d68ece63cbd679fdbc80",
-      "url":"whole/079d815f26d1de8d5406.gz",
+      "size":457774,
+      "lastModified":1797925406000,
+      "sha256":"a8a63babe3b06f9ecd94c83b30ace7015a9ac463f90ca2459ab3feb9fa4a123b",
+      "url":"whole/65d739c054eb257f2a02.gz",
       "gzip":true,
-      "rawSize":275954
+      "rawSize":457774
     },
     {
       "name":"plan-sea.current.json",
@@ -3338,6 +3342,6 @@
     "whole":16,
     "chunked":16,
     "chunks":436,
-    "rawBytes":919405333
+    "rawBytes":920093601
   }
 }
