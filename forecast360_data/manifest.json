@@ -1,7 +1,7 @@
 {
   "schema":"F360.webmanifest.1",
-  "generatedAt":"2026-12-22T10:42:31",
-  "revision":"80c7cc382be32689",
+  "generatedAt":"2026-12-29T11:08:07",
+  "revision":"c121a36217e8a7cb",
   "source":"Y:\\逸塑计划部\\20，预测对比\\历史预测对比",
   "files":[
     {
@@ -713,6 +713,18 @@
       "sha256":"cbf2a59d546c298e6926d633b39958d097ebba3508596c937e018469ed032bfe"
     },
     {
+      "name":"forecast_2026-12-28_20261229110725786_f8d59c2d_1.index.json",
+      "size":404933,
+      "lastModified":1798513646000,
+      "sha256":"d15ddf288b15d17dd3bf2220c2856490718031b75e8d946bcc92e5b34fce7beb"
+    },
+    {
+      "name":"forecast_2026-12-28_20261229110725786_f8d59c2d_1.view.json",
+      "size":946686,
+      "lastModified":1798513646000,
+      "sha256":"c780f2fe49da433c344d56dfe27e58e75af3a154166b8ba205e3bfd9e9a3b658"
+    },
+    {
       "name":"history_2025-01_20261216103902517_saucp_000_1.index.json",
       "size":224583,
       "lastModified":1797472199000,
@@ -1095,11 +1107,23 @@
       "size":3179763,
       "lastModified":1797907306000,
       "sha256":"d4e9a00cb681c7848156414bd6d32f2c426ea975be0675c884d39892d9431143"
+    },
+    {
+      "name":"history_2026-12_20261229110553621_6bd494eb_1.index.json",
+      "size":1853028,
+      "lastModified":1798513632000,
+      "sha256":"6a5540e44a51f3cc22dc2bd43ae43fe372e7fb2d5dbecdb40fce86db6570ff93"
+    },
+    {
+      "name":"history_2026-12_20261229110553621_6bd494eb_1.view.json",
+      "size":15096312,
+      "lastModified":1798513631000,
+      "sha256":"4e832e3089c24789a1f1a672a8cbff888737a9838eb858f14d292482032b7c18"
     }
   ],
   "summary":{
-    "files":182,
-    "indexes":91,
-    "views":91
+    "files":186,
+    "indexes":93,
+    "views":93
   }
 }
